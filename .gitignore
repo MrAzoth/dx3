@@ -1,0 +1,14 @@
+.vs/
+x64/
+*.aps
+*.obj
+*.pdb
+*.dll
+*.lib
+*.exp
+*.ilk
+*.idb
+*.ipch
+*.tlog
+*.recipe
+*.log

@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="dxfull32screen.vcxproj" Id="acbc7872-e5d6-40f7-93c3-9673d2d03b3f" />
+</Solution>
